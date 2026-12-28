@@ -1,22 +1,28 @@
-SmartRSS End-User License Agreement
+SmartRSS Software License
 
 Copyright (c) 2025-2026 Vinson Guo. All rights reserved.
 
-1. Grant of License
-Vinson Guo grants you a personal, non-exclusive, non-transferable, revocable
-license to download, install, and use SmartRSS on your devices for personal,
-non-commercial or commercial reading use.
+1. Permitted Use
+You are granted a worldwide, royalty-free, non-exclusive license to download,
+install, and use SmartRSS on any number of devices for personal, educational,
+organizational, or commercial purposes.
 
 2. Redistribution
-Redistribution of unmodified official SmartRSS packages through authorized
-distribution channels, including Flathub, is permitted. You may not reverse
-engineer, decompile, disassemble, modify, or redistribute modified versions of
-SmartRSS without prior written permission from the copyright holder.
+Redistribution of unmodified official SmartRSS packages is permitted, including
+through Flathub, Linux package repositories, and public mirrors, provided that
+the packages remain intact and retain all copyright and attribution notices.
 
-3. Disclaimer of Warranty
+3. Restrictions
+Without prior written permission from the copyright holder, you may not:
+- Modify, adapt, patch, or create derivative works from SmartRSS or its binaries;
+- Reverse engineer, decompile, or disassemble the software (except to the extent
+  expressly permitted by applicable law);
+- Redistribute modified versions of SmartRSS or remove copyright notices.
+
+4. Disclaimer of Warranty
 SmartRSS is provided "AS IS", without warranty of any kind, express or implied,
 including but not limited to the warranties of merchantability, fitness for a
 particular purpose, and non-infringement.
 
-4. Contact
+5. Contact
 Website: https://vinsonguo.github.io/projects/smartrss/
